@@ -66,7 +66,7 @@ npm run build
 
 ## Team
 
-- Marcelo Valeri Quispe Cruz — [LinkedIn](www.linkedin.com/in/marcelo-valeri-iatencion)
+- Marcelo Valeri Quispe Cruz — [LinkedIn](https://www.linkedin.com/in/marcelo-valeri-iatencion)
 - Alcántara Mondragón José Manuel — [LinkedIn](https://www.linkedin.com/in/enermik)
 
 ## Status
