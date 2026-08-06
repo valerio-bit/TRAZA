@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1.0",
+  "status": "prototype",
+  "country": {
+    "code": "PE",
+    "name": {
+      "es": "Perú",
+      "en": "Peru"
+    }
+  },
+  "legalFramework": [
+    {
+      "id": "pe-law-27806",
+      "title": "Ley N.º 27806 — Ley de Transparencia y Acceso a la Información Pública",
+      "generalResponseTermBusinessDays": 10,
+      "source": "https://www2.congreso.gob.pe/sicr/cendocbib/con6_uibd.nsf/9C7FAE0885FDDB8F05258ADE005C090F/%24FILE/ley_27806.pdf",
+      "caveat": {
+        "es": "Verificar texto y reglamento vigentes; existen excepciones y reglas para prórroga.",
+        "en": "Check the current law and regulation; statutory exceptions and extension rules apply."
+      }
+    }
+  ],
+  "officialTools": [
+    {
+      "name": "Portal de Transparencia Estándar",
+      "url": "https://www.transparencia.gob.pe/"
+    },
+    {
+      "name": "Facilita Perú",
+      "url": "https://facilita.gob.pe/"
+    }
+  ],
+  "pilotRegions": [
+    "Cajamarca",
+    "Junín",
+    "Ica",
+    "Lima",
+    "Arequipa",
+    "Huánuco",
+    "Áncash",
+    "Moquegua"
+  ],
+  "publicationPolicy": {
+    "humanReviewRequired": true,
+    "personalDataMinimization": true,
+    "rightOfReply": true,
+    "correctionLog": true
+  },
+  "notice": "Prototype country pack. Obtain Peruvian legal review before production use."
+}

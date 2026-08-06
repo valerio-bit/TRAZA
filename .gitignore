@@ -1,0 +1,33 @@
+# --- Dependencias y compilación ---
+node_modules/
+.next/
+dist/
+build/
+out/
+.wrangler/
+*.tsbuildinfo
+
+# --- Secretos: nunca en el repositorio ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.dev.vars
+
+# --- Sistema operativo y editores ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Cobertura y registros de pruebas ---
+coverage/
+playwright-report/
+test-results/
+*.log
