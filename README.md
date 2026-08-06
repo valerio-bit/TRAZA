@@ -64,6 +64,11 @@ npm test
 npm run build
 ```
 
+## Team
+
+- Marcelo Valeri Quispe Cruz
+- Alcántara Mondragón José Manuel — [LinkedIn](https://www.linkedin.com/in/enermik)
+
 ## Status
 
 Active development. Some functional blocks (the international country-pack
